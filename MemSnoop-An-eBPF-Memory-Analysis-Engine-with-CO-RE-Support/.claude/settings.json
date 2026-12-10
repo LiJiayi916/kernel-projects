@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /home/kkst/memsnoop log --oneline --all --decorate)",
+      "Bash(git -C /home/kkst/memsnoop log --stat --format=fuller)",
+      "Bash(git -C /home/kkst/memsnoop diff HEAD~1..HEAD --stat)",
+      "Bash(git -C /home/kkst/memsnoop show c4d9e93 --stat --format=fuller)",
+      "Bash(head -20 /proc/kallsyms 2>/dev/null || echo \"kallsyms not accessible or empty\")",
+      "Read(//proc/**)"
+    ]
+  }
+}
